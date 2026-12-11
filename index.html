@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="QCU Connect — a campus announcements and events hub concept for Quezon City University.">
+  <title>QCU Connect | Campus Updates</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="QCU Connect home">
+      <img src="assets/qcu-seal.jpeg" alt="Quezon City University seal" class="brand-seal">
+      <span><strong>QCU CONNECT</strong><small>QUEZON CITY UNIVERSITY</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#announcements" class="nav-link">Announcements</a>
+      <a href="#calendar" class="nav-link">Calendar</a>
+      <a href="#organizations" class="nav-link">Organizations</a>
+      <button class="nav-login" id="openLogin">Log in</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">ONE CAMPUS. ONE INFORMATION HUB.</p>
+        <h1>Stay connected<br><span>with QCU.</span></h1>
+        <p class="hero-text">Find campus announcements, academic dates, and student organization activities in one simple place.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#announcements">View announcements</a>
+          <a class="button button-outline" href="#calendar">Explore calendar</a>
+        </div>
+        <p class="hero-note">A student-focused campus information website concept.</p>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-top">
+          <span class="live-dot"></span><span>ACADEMIC YEAR 2026–2027</span>
+        </div>
+        <img src="assets/qcu-seal.jpeg" alt="" class="hero-seal">
+        <h2>QCU Connect</h2>
+        <p>Campus updates made easier to find.</p>
+        <div class="hero-card-rule"></div>
+        <div class="quick-stat"><strong>3</strong><span>campuses shown in the university identity reference</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap intro-strip">
+      <div><span class="strip-icon">✦</span><strong>Important updates</strong><p>Check the latest notices and reminders.</p></div>
+      <div><span class="strip-icon">▦</span><strong>Academic calendar</strong><p>Keep track of key university dates.</p></div>
+      <div><span class="strip-icon">◎</span><strong>Student organizations</strong><p>Discover activities around campus.</p></div>
+    </section>
+
+    <section id="announcements" class="section-wrap content-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAMPUS INFORMATION</p><h2>Announcements</h2><p class="section-subtitle">Browse updates in one organized feed.</p></div>
+        <span class="section-tag">DEMO CONTENT</span>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="announcementSearch" type="search" placeholder="Search announcements..." aria-label="Search announcements"></label>
+        <select id="announcementFilter" aria-label="Filter announcements">
+          <option value="all">All categories</option>
+          <option value="academic">Academic</option>
+          <option value="campus">Campus</option>
+          <option value="organizations">Organizations</option>
+        </select>
+      </div>
+      <div id="announcementList" class="announcement-grid">
+        <article class="announcement-card" data-category="academic">
+          <div class="card-meta"><span class="pill pill-academic">Academic</span><span>Sample notice</span></div>
+          <h3>Academic Calendar — A.Y. 2026–2027</h3>
+          <p>View the university calendar reference for first semester, second semester, and summer term.</p>
+          <a href="#calendar" class="text-link">View calendar <span>→</span></a>
+        </article>
+        <article class="announcement-card" data-category="campus">
+          <div class="card-meta"><span class="pill pill-campus">Campus</span><span>Sample notice</span></div>
+          <h3>Welcome to QCU Connect</h3>
+          <p>This concept website brings campus notices and student activities together in one convenient hub.</p>
+          <a href="#home" class="text-link">Back to home <span>→</span></a>
+        </article>
+        <article class="announcement-card" data-category="organizations">
+          <div class="card-meta"><span class="pill pill-org">Organizations</span><span>Sample notice</span></div>
+          <h3>Student Organization Updates</h3>
+          <p>Organization representatives can use this section to share approved activities and information.</p>
+          <a href="#organizations" class="text-link">Explore organizations <span>→</span></a>
+        </article>
+      </div>
+      <p id="noResults" class="empty-state" hidden>No announcements match your search.</p>
+    </section>
+
+    <section id="calendar" class="calendar-section">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">PLAN AHEAD</p><h2>Academic calendar</h2><p class="section-subtitle">Selected dates transcribed from the QCU A.Y. 2026–2027 calendar images you provided.</p></div>
+          <span class="section-tag">A.Y. 2026–2027</span>
+        </div>
+        <div class="calendar-layout">
+          <div class="term-card">
+            <div class="term-heading"><span>FIRST SEMESTER</span><b>2026</b></div>
+            <p class="term-dates">August 10 – December 12, 2026</p>
+            <ul class="date-list">
+              <li><time>Aug 10</time><span>Start of classes</span></li>
+              <li><time>Aug 19</time><span>Quezon Day</span></li>
+              <li><time>Aug 21</time><span>Ninoy Aquino Day</span></li>
+              <li><time>Aug 31</time><span>National Heroes' Day</span></li>
+              <li><time>Sep 18</time><span>Last day of dropping of subjects</span></li>
+              <li><time>Oct 5–10</time><span>Midterm examination</span></li>
+              <li><time>Nov 1–2</time><span>All Saints' Day / All Souls' Day</span></li>
+              <li><time>Nov 30</time><span>Bonifacio Day</span></li>
+              <li><time>Dec 1–12</time><span>Final examination period (dates listed in calendar)</span></li>
+              <li><time>Dec 14</time><span>Start of Christmas break for students</span></li>
+              <li><time>Dec 28</time><span>Release of grade slips</span></li>
+            </ul>
+          </div>
+          <div class="term-card term-card-dark">
+            <div class="term-heading"><span>SECOND SEMESTER</span><b>2027</b></div>
+            <p class="term-dates">January 11 – May 15, 2027</p>
+            <ul class="date-list">
+              <li><time>Jan 4–8</time><span>Enrollment period</span></li>
+              <li><time>Jan 11</time><span>Start of classes</span></li>
+              <li><time>Feb 19</time><span>Last day of dropping of subjects</span></li>
+              <li><time>Mar 1–5</time><span>Midterm examination</span></li>
+              <li><time>Mar 11–17</time><span>Holy Week (as listed in calendar)</span></li>
+              <li><time>Apr 24–30</time><span>Final examination (graduating)</span></li>
+              <li><time>May 10–15</time><span>Final examination (non-graduating)</span></li>
+              <li><time>May 31</time><span>Release of grade slips</span></li>
+            </ul>
+            <p class="calendar-footnote">Some dates in the source calendar are marked tentative. Please confirm official updates with QCU.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="organizations" class="section-wrap content-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">STUDENT COMMUNITY</p><h2>Organizations</h2><p class="section-subtitle">A space for recognized campus groups to share their activities.</p></div>
+        <span class="section-tag">PLACEHOLDER PROFILES</span>
+      </div>
+      <div class="org-grid">
+        <article class="org-card"><div class="org-avatar">Q</div><div><h3>Student Organizations</h3><p>Updates and activities from recognized student groups.</p></div><span class="org-arrow">→</span></article>
+        <article class="org-card"><div class="org-avatar avatar-blue">C</div><div><h3>College Communities</h3><p>College- and department-related announcements.</p></div><span class="org-arrow">→</span></article>
+        <article class="org-card"><div class="org-avatar avatar-gold">E</div><div><h3>Campus Events</h3><p>Programs, activities, and event registration information.</p></div><span class="org-arrow">→</span></article>
+      </div>
+      <div class="join-banner"><div><p class="eyebrow">FOR STUDENTS</p><h2>Be in the loop.</h2><p>Use the website concept to keep campus information easy to find.</p></div><button class="button button-light" id="openRegister">Create a demo account</button></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><img src="assets/qcu-seal.jpeg" alt=""><span><strong>QCU CONNECT</strong><small>QUEZON CITY UNIVERSITY</small></span></div>
+    <p>Student project concept · Not an official QCU website</p>
+    <span class="copyright">© 2026 QCU Connect concept</span>
+  </footer>
+
+  <div class="modal-backdrop" id="authModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <img src="assets/qcu-seal.jpeg" alt="" class="modal-seal">
+      <p class="eyebrow">QCU CONNECT</p>
+      <h2 id="modalTitle">Welcome back</h2>
+      <p class="modal-copy">This is a front-end demonstration. Do not enter a real password or sensitive student information.</p>
+      <form id="authForm">
+        <label>University email<input type="email" placeholder="student@example.com" required></label>
+        <label>Password<input type="password" placeholder="Demo password" required minlength="4"></label>
+        <button class="button button-maroon" type="submit" id="authSubmit">Log in (demo)</button>
+      </form>
+      <p class="modal-switch" id="switchMode">New here? <button type="button">Create a demo account</button></p>
+      <p id="authMessage" class="form-message" role="status"></p>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
